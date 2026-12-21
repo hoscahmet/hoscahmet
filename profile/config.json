@@ -1,0 +1,190 @@
+{
+  "username": "hoscahmet",
+  "name": "Ahmet Hoşca",
+  "role": "Senior Full Stack & AI Engineer",
+  "focus": "Mobile, web, cloud and AI",
+  "skills": {
+    "roots": {
+      "name": "Languages",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Swift"
+      ]
+    },
+    "branches": [
+      {
+        "name": "AI",
+        "color": {
+          "light": "#8A6CD1",
+          "dark": "#B7A3F2"
+        },
+        "items": [
+          "Claude",
+          "OpenAI",
+          {
+            "name": "Gemini",
+            "icon": "Google Gemini"
+          },
+          {
+            "name": "Vertex AI",
+            "icon": "Google Cloud"
+          },
+          "Prompt Engineering",
+          {
+            "name": "MCP",
+            "icon": "Model Context Protocol"
+          },
+          "LangChain",
+          "LangGraph",
+          "RAG",
+          "Qdrant",
+          "Hugging Face",
+          "vLLM",
+          "ONNX",
+          "Kaggle",
+          "n8n"
+        ]
+      },
+      {
+        "name": "Backend",
+        "color": {
+          "light": "#3C85BE",
+          "dark": "#8DC2EC"
+        },
+        "items": [
+          "Node.js",
+          "Express",
+          "Hono",
+          "FastAPI",
+          "GraphQL",
+          {
+            "name": "WebSockets",
+            "icon": "websockets"
+          },
+          "Convex",
+          "PostgreSQL",
+          "MongoDB",
+          "MySQL"
+        ]
+      },
+      {
+        "name": "Cloud",
+        "color": {
+          "light": "#B98A2A",
+          "dark": "#E8C06A"
+        },
+        "items": [
+          "AWS",
+          "Google Cloud",
+          "Firebase",
+          "Cloudflare",
+          "Vercel",
+          {
+            "name": "Oracle Cloud",
+            "icon": "aws"
+          }
+        ]
+      },
+      {
+        "name": "Mobile & desktop",
+        "color": {
+          "light": "#4C956C",
+          "dark": "#8ED3A6"
+        },
+        "items": [
+          "React Native",
+          "Expo",
+          {
+            "name": "Skia",
+            "icon": "code"
+          },
+          "Electron"
+        ]
+      },
+      {
+        "name": "Web",
+        "color": {
+          "light": "#CC5F86",
+          "dark": "#EFA3BE"
+        },
+        "items": [
+          "React",
+          "Next.js",
+          "Vite",
+          "Redux",
+          "Zustand",
+          "TanStack Query",
+          "Tailwind CSS",
+          "shadcn/ui",
+          "Three.js"
+        ]
+      },
+      {
+        "name": "Product & growth",
+        "color": {
+          "light": "#7F8F3A",
+          "dark": "#C7D58A"
+        },
+        "items": [
+          "Figma",
+          "Google Tag Manager",
+          "Insider"
+        ]
+      },
+      {
+        "name": "DevOps",
+        "color": {
+          "light": "#2E948F",
+          "dark": "#84D2CC"
+        },
+        "items": [
+          "Docker",
+          "GitHub Actions",
+          "Git",
+          "Tailscale"
+        ]
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://ahmethosca.com",
+      "icon": "globe"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/hoscahmet",
+      "icon": "github"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/channel/UC18oPNwfS7RPfZ4IY-A6zRw",
+      "icon": "youtube"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmet-ho%C5%9Fca-9196aa167/",
+      "icon": "linkedin"
+    }
+  ],
+  "colors": {
+    "light": {
+      "text": "#1F2328",
+      "muted": "#59636E",
+      "line": "#D1D9E0",
+      "bark": "#A1887F",
+      "sap": "#E9B949"
+    },
+    "dark": {
+      "text": "#E6EDF3",
+      "muted": "#9198A1",
+      "line": "#3D444D",
+      "bark": "#8D7B70",
+      "sap": "#FFE08A"
+    }
+  },
+  "motto": "Chronically curious. I learn something new every week, usually by breaking it first."
+}
